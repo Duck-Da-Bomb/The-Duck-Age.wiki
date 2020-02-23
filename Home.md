@@ -9,4 +9,4 @@ Duck Da Bomb is a strategy board that helps the kids to understand the fundament
 * Co-op mode and VS is available. 
 
 ## Content Page
-1. Game Components
+1. [Game Components](https://github.com/duckdabomb/duckage/wiki/1.-Game-Components)
