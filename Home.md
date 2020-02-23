@@ -10,3 +10,4 @@ Duck Da Bomb is a strategy board that helps the kids to understand the fundament
 
 ## Content Page
 1. [Game Components](https://github.com/duckdabomb/duckage/wiki/1.-Game-Components)
+2. [How to Play](https://github.com/duckdabomb/duckage/wiki/2.-How-to-Play)
