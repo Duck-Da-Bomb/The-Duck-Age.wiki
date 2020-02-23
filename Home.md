@@ -1,4 +1,4 @@
-# The Duck Da Bomb Manual wiki!
+# Welcome to the Duck Da Bomb Manual wiki!
 
 Duck Da Bomb is a strategy board that helps the kids to understand the fundamental of coding through board game without a computer. 
 
