@@ -6,7 +6,7 @@ Duck Da Bomb is a strategy board that helps the kids to understand the fundament
 * Number of players is from 2 to 6. 
 * Single-player mode is in the work. 
 * The duration of the game is 30 minutes but it depends on the gameplay. 
-* Co-op mode and VS is available. 
+* Co-op mode and VS mode is available. 
 
 ## Content Page
 1. [Game Components](https://github.com/duckdabomb/duckage/wiki/1.-Game-Components)
